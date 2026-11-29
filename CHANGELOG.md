@@ -2,6 +2,11 @@
 
 All notable changes to `de-ridder-den-hertog-php-sdk` will be documented in this file.
 
+## 2.0.0 - 2026-11-29
+
+- Requires PHP 8.6
+- Bumped dev tooling: Pint 1.32, PHPStan 2.3, PHPUnit 13.4, phpdotenv 5.8; CI runs on PHP 8.6
+
 ## 1.2.2 - 2026-11-22
 
 - Fixed SetCustomer omitting falsy fields such as `Company => 0` or `EmailPakbonnen => ''`, only null fields are omitted now
